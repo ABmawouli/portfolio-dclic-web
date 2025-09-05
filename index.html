@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | ABALO Mawouli</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <header>
+  <nav>
+    <div class="logo">Mawouli ABALO</div>
+
+    <!-- Bouton burger -->
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <ul class="menu" id="menu">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- Accueil -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Salut, je suis <span>ABALO Mawouli</span></h1>
+      <p>
+        Développeur <strong>Web & Mobile</strong>, passionné par la création 
+        d’expériences numériques modernes, accessibles et engageantes.
+      </p>
+      <a href="#contact" class="btn">Me Contacter</a>
+    </div>
+    <div class="hero-image">
+      <img src="image/maphoto.jpg" alt="Photo de ABALO Mawouli">
+    </div>
+  </section>
+
+  <!-- Présentation -->
+  <main class="container">
+    <section id="apropos">
+      <h2>À propos de moi</h2>
+      <p>
+        Je suis <strong>ABALO Mawouli</strong>, aussi connu sous le nom de <strong>KIL-DEVESTG</strong>.  
+        Passionné par les technologies, je me spécialise dans le <em>développement web et mobile</em>.  
+      </p>
+      <p>
+        Mon parcours a débuté avec le programme <strong>D-CLIC</strong>, où j’ai découvert les bases du 
+        <span>HTML, CSS et JavaScript</span>. Depuis, j’ai multiplié les projets personnels et collaboratifs, 
+        consolidant mes compétences et élargissant ma vision du numérique.
+      </p>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets">
+      <h2>Mes projets récents</h2>
+
+      <div class="project">
+        <h3>Exercices de développement web</h3>
+        <p>
+          Plusieurs exercices pratiques réalisés en <strong>HTML, CSS et JavaScript</strong>, 
+          afin de renforcer ma maîtrise des bases et d’expérimenter de nouvelles techniques.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Site web de B UNIVERS COSMÉTIQUES</h3>
+        <p>
+          Développement d’un site vitrine pour une entreprise spécialisée dans les produits cosmétiques naturels.  
+          Le site inclut des sections : <em>Nos Produits, Contact, À propos</em>, et une gestion simplifiée du catalogue.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Compétences -->
+  <section id="competences" class="competences">
+    
+    <div class="competence">
+      <h3>HTML – La structure</h3>
+      <img src="image/html.png" width="300" alt="Logo HTML">
+      <p>
+        HTML m’a permis de construire mes premières pages.  
+        C’est la base de tous mes projets web et l’ossature sur laquelle je bâtis des sites solides.
+      </p>
+    </div>
+
+    <div class="competence">
+      <h3>CSS – Le style</h3>
+      <img src="image/CSS-Logo.png" width="300" alt="Logo CSS">
+      <p>
+        Avec CSS, je donne vie à mes créations : couleurs, animations, responsive design.  
+        J’aime concevoir des interfaces modernes et agréables à utiliser.
+      </p>
+    </div>
+
+    <div class="competence">
+      <h3>JavaScript – L’interactivité</h3>
+      <img src="image/javascript.png" width="300" alt="Logo JavaScript">
+      <p>
+        JavaScript me permet d’apporter de la dynamique aux sites.  
+        De la manipulation du DOM aux fonctionnalités complexes, 
+        j’utilise ce langage pour créer des expériences interactives.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contactez-moi</h2>
+      <p>Une question, une idée de projet ou une collaboration ? Écrivez-moi !</p>
+      
+      <form action="#" method="post">
+        <div class="input-group">
+          <label for="name">Nom</label>
+          <input type="text" id="name" name="name" placeholder="Votre nom" required>
+        </div>
+
+        <div class="input-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Votre e-mail" required>
+        </div>
+
+        <div class="input-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+
+      <div class="contact-info">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/mawouli-abalo-bbb467290/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/ABmawouli" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+          <li><a href="tel:+22899457653"><i class="fas fa-phone-alt"></i> Téléphone: +228 92 56 23 56</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ABALO Mawouli | Tous droits réservés.</p>
+    <p>Développé avec et passion pour le code.</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
